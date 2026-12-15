@@ -1,0 +1,19 @@
+# Abhishek Jha
+
+> I’m a computer science graduate from Kathmandu. I study how machine learning models behave when data is scarce or unreliable, and I build data pipelines and software that people use.
+
+## Projects
+
+- [Low-resource Nepali sentiment classification](https://ajha.com.np/research/nepali-sentiment/) — With just 1% of the training data, the classifier missed every neutral example. I tested whether changing the text representation or the cost of an error could help.
+
+- [Machine learning under data corruption](https://ajha.com.np/research/data-corruption/) — A classifier kept more than 81% accuracy under the strongest feature noise I tested. It still missed over half the people in the smaller income class.
+
+- [RecoMed](https://ajha.com.np/research/recomed/) — Our team built a clinical decision-support prototype that connects symptom classification to medication and diet lookups. We presented the work at ICIoT 2025.
+
+- [HealthConnect DB Optimizer](https://ajha.com.np/work/healthconnect/) — During my internship at And Circles, I worked on the relational model and SQL queries behind a healthcare data platform.
+
+- [eBodhak](https://ajha.com.np/work/ebodhak/) — I built a responsive Vue frontend that helps students in Nepal move between courses, live classes and practice tests.
+
+## Profile
+
+- [Public profile](https://ajha.com.np/profile.json)
